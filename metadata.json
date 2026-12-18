@@ -1,0 +1,6 @@
+{
+  "name": "Christmas Mystery Gifts",
+  "description": "Magical anime-inspired pink, red, white, and gold Christmas experience with Room Gift Race, Couple Open World, 1,100+ love thoughts and gifts, voice messages, songs, and animated gift links.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
